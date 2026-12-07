@@ -30,7 +30,7 @@ if op == 2:
 
 
 
-print('Can you tell me the missing operator\n')
+typewriter('Can you tell me the missing operator\n')
 qn = str(num1) + ' __ ' + str(num2) + ' = ' + str(rhs) + '\n'
 answer = input(qn)
 
@@ -42,7 +42,7 @@ else:
 
 print()
 num3 = random.randint(1, 100)
-print(num3)
+
 
 
 op1 = random.randint(0, 1)
@@ -62,12 +62,21 @@ if op2 == 1:
   rhs = rhs - num3
 
 
-print('Can you tell me the missing operator\n')
+typewriter('Can you tell me the missing operator\n')
 qn = str(num1) + ' __ ' + str(num2) + ' __ ' + str(num3) + ' = ' + str(rhs) + '\n'
 answer = input(qn)
 
 
 if answer[0] == op_list[op1] and answer[1] == op_list[op2]:
-  print(' okay, good job')
+  typewriter(' okay, good job')
 else: 
-  print('Nope')
+  typewriter('Nope')
+print("")
+print()
+print()
+print()
+print()
+print()
+print()
+typewriter('That is all for today. thank you for practicing with me!')
+
