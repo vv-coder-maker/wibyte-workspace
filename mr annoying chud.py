@@ -1,6 +1,16 @@
-print("So you want to schedule an meeting with me ???")
-print("Alright, but...")
-print("First you have to pass this quiz")
+import time
+
+
+def typewriter(text, delay=0.05):
+    for char in text:
+        print(char, end="", flush=True)
+        time.sleep(delay)
+    print()  # Move to the next line when done
+
+
+typewriter("So you want to schedule an meeting with me ???")
+typewriter("Alright, but...")
+typewriter("First you have to pass this quiz")
 print(); 
 
 
@@ -10,51 +20,54 @@ print();
 #print(answer.strip(), 'apple', sep='')
 
 
-answer = input("ok, tell me what action words are called in English?\n")
+answer = input("ok, who is the goat, me or ronaldo?")
 
 
 # Notice the use of lower()
 
-if answer.lower() == "verbs":
-    print("Correct, but that was only a warm up ...")
+if answer.lower() == "you":
+    typewriter("duh, wh else would it be?")
 else:
-    print("bruh, your chance of getting to meet me in person are even lower than your grades")  
+    typewriter("bruh, your chance of getting to meet me in person are even lower than your grades")  
 print()
 
-answer = input("Give me an 8 letter English word with at least 3 vowels\n")
-if len(answer) == 8:
-    print("Your word has 8 letters ...")
+
+
+
+
+answer = input("Give me an 15 letter English word with every single vowel in it, including Y.")
+if len(answer) == 15:
+    print("Your word has 16 letters ...")
     count_a = answer.count('a')
     count_e = answer.count('e')
     count_i = answer.count('i')
     count_o = answer.count('o')
     count_u = answer.count('u')
+    count_y = answer.count('Y')
     
-    count_vowels = count_a+count_e+count_i+count_o+count_u 
-    if count_vowels > 3:
+    count_vowels = count_a+count_e+count_i+count_o+count_u+count_y 
+    if count_a and count_e and count_i and count_o and count_u and count_vowels> 0:
         print("Oof ... you gave me more than 3 vowels")
         print("You are wasting my time, I needed only 3.")
-    elif count_vowels < 3:
+    elif count_a <0:
         print("that had less than 3 vowels")
-        print("You tried to act smart, but I caught you.")
-    else:
-        print("What ... exactly 3 vowels ...")
-        print("You are not motivated, you are not putting any extra effort")
+        print("Are you deaf, or do you just have 20 iq?")
+    
 else:
-    print("You seem to be a disaster.")
-    print("That word did not even have 8 letters.")
+    print("You seem to be a failure.")
+    
 
 print()
-sentence = input("ok, tell me a sentence ending in 'wise assistant' (no question please)\n")
-# print(sentence.endswith('wise assistant.'))
-if sentence.endswith('wise assistant'):
+sentence = input("ok, tell me a sentence ending in ' chud is the best.' (no question please)\n")
+
+if sentence.endswith('chud is the best'):
     print("Haven't you learnt about punctuations?")
 elif sentence.endswith('wise assistant.'):
-    len_first = sentence.find(' ')
-    if len_first < 5:
-        print("The first word in the sentence is too short.")
+    len_first = sentence.find('chud is the best. ')
+    if len_first < 13:
+        print("oh my god the first word is so short it's not even 13 letters long!")
 else:
-    print("I really think you will make the prof. furious.")
+    print("Stop Showing your dumbness, deafness, and stupidity.")
 
 print()   
 print("Ok, pick your preferred appointment time for next Monday(A/B/C/D)")
@@ -63,16 +76,16 @@ print("C. 24 mins before noon", "D. 48 mins after sunset", sep='\t');
 appointment = input('Select your slot (A/B/C/D)\n')
 
 if appointment == 'A':
-    print("Careful, Prof may be sleepy.")
+    print("Oh my god, how jobless are you? You want to meet me at Midnight?!! ARE YOU MAD?!?.")
 elif appointment == 'B':
-    print("Warning, Prof. may be jogging.")
+    print("Are you crazy? how do you not exercise? Gee, you moust be real chunky.")
 elif appointment == 'C':
-    print("Beware, Prof. may be hungry.")
+    print("Now you're telling me that you don't eat luch.")
 else:
-    print("Caution, Prof. may be tired.")
+    print("I guess this is fine")
 
 print()
-print("Good luck for your appointment, bye for now!")
+print("I so relieved that this is over.....")
 
 
 
