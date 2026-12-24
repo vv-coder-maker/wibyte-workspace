@@ -36,6 +36,9 @@ else:
     typewriter("l")
     typewriter("l")
     typewriter("llllll")
+    print()
+    print()
+    print()
 
 
 
